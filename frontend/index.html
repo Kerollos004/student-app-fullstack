@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> student applecation </title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <section class="app-form">
+        <h3> student applecation </h3>
+        <form action="">
+            <div class="id-div">
+                <input   id="id" type="text" placeholder="student id">
+                <button   id="id-btn" type="button">auto id</button>
+            </div>
+            <input  id="name"  type="text" placeholder="name">
+            <div>
+                <input  id="age"  type="number" placeholder="age">
+                <p id="age-alert"> age must be less than 25 </p>
+            </div>
+            <div>
+                <input  id="email"  type="email" placeholder="student email">
+                <p id="email-alert">email address must have special character and on uppercase letter</p>
+            </div>
+            <input  id="img"  type="file" placeholder="student image (optional) " class="img">
+            <button  id="add-btn"  class="add-btn" type="submit"> add student </button>
+        </form>
+    </section>
+    <section class="students">
+        <article class="filter">
+            <h3> all students </h3>
+            <input type="text" placeholder="search student">
+        </article>
+        <article class="students-wrapper">
+        </article>
+    </section>
+    <script src="script.js" ></script>
+</body>
+</html>

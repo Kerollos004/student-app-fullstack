@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: all .4s;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    outline: none;
+}
+body{
+    width: 100%;
+    padding: 30px;
+    background: #ab8997;
+    background: radial-gradient(circle,rgba(171, 137, 151, 1) 0%, rgba(98, 128, 168, 1) 100%);
+}
+.app-form{
+    width: 100%;
+    padding: 15px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.801);
+    margin-bottom: 15px;
+}
+.app-form h3{
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #ab8997;
+    text-align: center;
+}
+.app-form form{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+}
+.app-form  div input {
+    width: 100%;
+    margin-bottom: 5px;
+}
+.app-form  div p{
+    color: red;
+    display: none;
+}
+.app-form  div p.active{
+    display: block;
+}
+.app-form  div input.warn{
+    background-color: rgb(255, 0, 0 , .5);
+    border-color: red;
+}
+.app-form form input ,  .students .filter input{
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid transparent;
+    font-size: 18px;
+    background-color: white;
+
+}
+.app-form input:focus{
+    border-color: #ab8997;
+    background-color: rgba(154, 115, 131, .2);
+}
+.id-div {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 10px;
+    align-items: center;
+}
+.id-div button{
+    padding: 10px;
+    background-color: white;
+    border: 0;
+    border-radius: 20px;
+    font-size: 18px;
+}
+.app-form form .img{
+    grid-column: span 2;
+}
+.app-form form .add-btn{
+    grid-column: span 2;
+    background-color: white;
+    border: 0;
+    border-radius: 20px;
+    font-size: 18px;
+    padding: 10px;
+}
+.id-div button:hover ,.app-form form  .add-btn:hover{
+    background-color: #ab8997;
+}
+@media screen and (max-width:768px) {
+    body{
+        padding: 10px;
+    }
+    .app-form form{
+        grid-template-columns: 1fr; 
+    }
+    
+
+    .app-form form input.img, 
+    .app-form form .add-btn {
+        grid-column: span 1;
+    }
+
+    .id-div {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    .app-form  input {
+        width: 100%;
+    }
+}
+.filter{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.filter h3{
+    font-size: 25px;
+    color: white;
+}
+.filter input{
+    width: 300px;
+}
+.students-wrapper{
+    display: grid;
+    grid-template-columns: repeat(auto-fill , minmax(min(100%, 380px) , 1fr));
+    gap: 10px;
+}
+.student{
+    padding: 20px;
+    border-radius: 20px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.student img{
+    width: 200px;
+    height: 200px;
+    margin-bottom: 10px;
+    border-radius: 50%;
+}
+@media screen and (max-width:768px) {
+    .filter{
+        flex-direction: column;
+        align-items: start;
+    }
+    .filter input{
+        width: 100%;
+    }
+}
+
